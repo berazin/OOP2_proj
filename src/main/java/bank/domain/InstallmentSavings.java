@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 
 public final class InstallmentSavings extends FinancialProduct {
     public InstallmentSavings(BigDecimal rate, int months) {
-        super("적금", rate, months);
+        super("정기적금", rate, months);
     }
 
     @Override protected Estimate calculate(BigDecimal payment) {
