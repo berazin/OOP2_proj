@@ -68,7 +68,6 @@ Java 표준 라이브러리로 작성했습니다. 별도 데이터베이스나 
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   ├── UML/                      # 객체지향 설계 UML 문서
 │   └── test-results/             # 테스트 및 앱 화면 캡처
 ├── out/
 │   ├── OOP2Bank/                 # Windows 실행 폴더
